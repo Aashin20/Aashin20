@@ -19,6 +19,7 @@
 - ➗ [Math FreeForm](https://github.com/Aashin20/DaleView) - An iOS app which helps students with math
    
 ##### LEGACY PROJECTS
+- 🏪 [Kadakkaran](https://github.com/Aashin20/Kadakkaran) - Voice based ERP for local grocery stores
 - 🤖 [Nudge AI](https://github.com/Aashin20/Nudge-AI) - An AI which gives real-time suggestions during sales calls
 - 📈 [Leap](https://github.com/Aashin20/Leap-Frontend) - Streamline campus recruitment
 - 🦴 [IsItBroken?](https://github.com/Aashin20/IsItBroken) - Detect if an ankle injury is a sprain or fracture using Ottawa ankle rules(Swift Student Challenge Submission)
