@@ -14,6 +14,7 @@
 
 ##### CURRENT PROJECTS
 - 🗳️ [evmTrack](https://evm.sec.kerala.gov.in/) - Used by State Election Commission Kerala to manage EVM inventory
+- 📅 [Advent of Code 2026](https://github.com/Aashin20/Advent-of-Code-2026) - My solutions to Advent of Code 2026
 - 🧠 [Leetcode Solutions](https://github.com/Aashin20/LeetCode-Solutions) - My solutions to various leetcode questions
 - 🏫 [Dale View](https://github.com/Aashin20/DaleView) - Developing the official website of Dale View College of Pharmacy
 - ➗ [Math FreeForm](https://github.com/Aashin20/DaleView) - An iOS app which helps students with math
