@@ -27,7 +27,7 @@
 - 🧠 [NeuroTone](https://github.com/Aashin20/NeuroTone) - Accessible Parkisons disease detection app
 - 📈 [Sales Outreach](https://github.com/Aashin20/Sales-Outreach) - Generate personalized outreach message for a prospect(person + company)
 - 📊 [Leetcode Progress Tracker](https://github.com/Aashin20/Leetcode-Progress-Tracker) - Track progress for various lc sheets;includes habit tracker too
-- ✍️ [PunditAI](https://github.com/Aashin20/PunditAI) - Effortlessly generate upto 10K words & more through existing LLMs
+- ✍️ [PunditAI](https://github.com/Aashin20/PunditAI) - Effortlessly generate upto 10K words & more using small LLMs
 - 🐶 [BarkTrack](https://github.com/Aashin20/BarkTrack) - An app to help dog owners track and detect various stuff related to their pet
 - 🔬 [Maitri Associates](https://maitriassociates.org/) - Developed the official website of Maitri Associates an IT service firm
 - 🏫 [Register Your Presence](https://github.com/Aashin20/Register-Your-Presence) - App used by SRM CTech department to mark faculty attendance during meetings
