@@ -14,10 +14,10 @@
 
 ##### CURRENT PROJECTS
 - 🗳️ [evmTrack](https://evm.sec.kerala.gov.in/) - Used by State Election Commission Kerala to manage EVM inventory
+- ⏳ [Recap](https://recap2026.me/) - Create year recap reels in seconds completely offline
 - 📅 [Advent of Code 2026](https://github.com/Aashin20/Advent-of-Code-2026) - My solutions to Advent of Code 2026
 - 🧠 [Leetcode Solutions](https://github.com/Aashin20/LeetCode-Solutions) - My solutions to various leetcode questions
 - 🏫 [Dale View](https://github.com/Aashin20/DaleView) - Developing the official website of Dale View College of Pharmacy
-- ➗ [Math FreeForm](https://github.com/Aashin20/DaleView) - An iOS app which helps students with math
    
 ##### LEGACY PROJECTS
 - 🏪 [Kadakkaran](https://github.com/Aashin20/Kadakkaran) - Voice based ERP for local grocery stores
@@ -37,6 +37,7 @@
 - 🧪 [JivaLabs](https://github.com/Aashin20/JivaLabs) - Audio,Video and Image based disease detection app
 - 🌞 [Affirmations](https://github.com/Aashin20/Affirmations) - Generate personalized affirmations based on mood
 - 📍 [Monitor](https://github.com/Aashin20/Monitor) - Student attendance with geofencing
+- ➗ [Math FreeForm](https://github.com/Aashin20/DaleView) - An iOS app which helps students with math
 - 📚 [LearnoBuddy](https://github.com/Aashin20/MCC) - A quiz app for class 10 matriculation students
 - 📊 [ERP](https://github.com/Aashin20/ERP) - Building the next generation of customizable ERP systems
 - 🧭 [CodePath](https://github.com/Aashin20/CodePath-Server) - Convert any coding problem into a structured roadmap
